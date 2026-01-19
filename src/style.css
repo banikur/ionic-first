@@ -1,0 +1,86 @@
+:root {
+  /* --- AESTHETIC: CYBER-NAVY FLEET --- */
+  
+  /* Palette - Calm Confidence */
+  --c-navy-deep: #0A1B3F;    /* Deepest Background */
+  --c-navy-mid: #132A5E;     /* Card Background */
+  --c-navy-light: #1E3A8A;   /* Interactive/Highlight */
+  
+  --c-steel: #94A3B8;        /* Muted Text / Icons */
+  --c-cyan: #38BDF8;         /* Primary Accent (Info/Status) */
+  --c-green: #34D399;        /* Success */
+  --c-amber: #FBBF24;        /* Warning */
+  --c-text: #F8FAFC;         /* Primary Text (Off-white) */
+  
+  /* Ionic Overrides - Backgrounds */
+  --ion-background-color: var(--c-navy-deep);
+  --ion-item-background: transparent;
+  --ion-card-background: var(--c-navy-mid);
+  
+  /* Ionic Overrides - Text */
+  --ion-text-color: var(--c-text);
+  --ion-font-family: 'Manrope', sans-serif;
+  
+  /* Ionic Overrides - Colors */
+  --ion-color-primary: var(--c-cyan);
+  --ion-color-primary-rgb: 56, 189, 248;
+  --ion-color-primary-contrast: var(--c-navy-deep);
+  
+  --ion-color-secondary: var(--c-navy-light);
+  --ion-color-secondary-rgb: 30, 58, 138;
+  --ion-color-secondary-contrast: #fff;
+  
+  --ion-color-success: var(--c-green);
+  --ion-color-warning: var(--c-amber);
+  --ion-color-danger: #F43F5E;
+  
+  /* Typography */
+  --font-heading: 'Sora', sans-serif;
+  --font-body: 'Manrope', sans-serif;
+  --font-mono: 'IBM Plex Mono', monospace;
+  
+  /* UI Components */
+  --radius-card: 12px;
+  --radius-btn: 8px;
+  --shadow-soft: 0 4px 20px rgba(0, 0, 0, 0.25);
+  --border-subtle: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+/* Global Reset */
+body {
+  font-family: var(--font-body);
+  background: var(--c-navy-deep);
+  color: var(--c-text);
+}
+
+/* Typography Utilities */
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading);
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  margin-top: 0;
+}
+
+/* Card Styling - Quiet Power */
+ion-card {
+  border-radius: var(--radius-card);
+  box-shadow: var(--shadow-soft);
+  border: var(--border-subtle);
+  margin-bottom: 24px;
+  transition: transform 0.2s ease;
+}
+
+/* Button Styling - Solid & Calm */
+ion-button {
+  --border-radius: var(--radius-btn);
+  --box-shadow: none;
+  font-family: var(--font-heading);
+  font-weight: 500;
+  letter-spacing: 0.02em;
+}
+
+/* Ambient Gradient Background for Pages */
+.page-background {
+  background: radial-gradient(circle at 50% 0%, var(--c-navy-mid) 0%, var(--c-navy-deep) 80%);
+  min-height: 100vh;
+}
